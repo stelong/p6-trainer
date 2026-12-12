@@ -5,6 +5,8 @@ sampler. Pick a procedure and the device shows you, in order, which buttons to
 hold, which to press and which knobs to turn. Then you can try it yourself by
 clicking on the device.
 
+**Try it online: <https://stelong.github.io/p6-trainer/>**
+
 > **Unofficial fan project.** Not affiliated with or endorsed by Roland
 > Corporation. See [Disclaimer](#disclaimer).
 
@@ -37,6 +39,9 @@ npm install
 npm run dev      # http://localhost:5173
 npm run build    # static site in dist/
 ```
+
+Every push to `main` builds the site and deploys it to GitHub Pages
+(`.github/workflows/deploy.yml`).
 
 ## Stack
 
